@@ -1,0 +1,20 @@
+{
+  "customer": {
+    "customer_id": "CUST-1003",
+    "first_name": "Daniel",
+    "last_name": "Okafor",
+    "date_of_birth": "1968-02-21",
+    "email": "daniel.okafor@example.com",
+    "policy_number": "POL-HPR-90145",
+    "product_code": "HEALTH-PREMIER",
+    "policy_start_date": "2025-09-01"
+  },
+  "claim": {
+    "claim_reference": "CLM-2026-0003",
+    "claim_type": "OUTPATIENT",
+    "treatment_requested": "Cardiology consultation, echocardiogram and exercise tolerance test",
+    "estimated_cost_gbp": 1650.0,
+    "date_of_service": "2026-12-20"
+  },
+  "gp_letter_file": "sample_data/gp_letters/gp-letter-cust-1003.pdf"
+}

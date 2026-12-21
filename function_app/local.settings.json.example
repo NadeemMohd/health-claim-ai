@@ -1,0 +1,29 @@
+{
+  "IsEncrypted": false,
+  "Values": {
+    "FUNCTIONS_WORKER_RUNTIME": "python",
+    "AzureWebJobsStorage": "UseDevelopmentStorage=true",
+
+    "AZURE_OPENAI_ENDPOINT": "https://<your-foundry-resource>.openai.azure.com/",
+    "AZURE_OPENAI_API_KEY": "<key - or leave empty to use Managed Identity>",
+    "AZURE_OPENAI_API_VERSION": "2024-10-21",
+    "AZURE_OPENAI_CHAT_DEPLOYMENT": "gpt-4.1",
+    "AZURE_OPENAI_EMBEDDING_DEPLOYMENT": "text-embedding-3-small",
+    "EMBEDDING_DIMENSIONS": "1536",
+    "CHAT_TEMPERATURE": "0",
+
+    "AZURE_SEARCH_ENDPOINT": "https://<your-search-service>.search.windows.net",
+    "AZURE_SEARCH_API_KEY": "<query or admin key - or leave empty to use Managed Identity>",
+    "SEARCH_INDEX_HANDBOOK": "policy-handbook",
+    "SEARCH_INDEX_CONDITIONS": "health-condition-rules",
+    "USE_SEMANTIC_RANKER": "false",
+
+    "GP_LETTER_CONTAINER": "gp-letters",
+    "GP_LETTER_STORAGE_CONNECTION": "UseDevelopmentStorage=true",
+    "GP_LETTER_STORAGE_ACCOUNT_URL": "",
+
+    "SYNC_WAIT_MS": "60000",
+    "MIN_CONFIDENCE": "0.7",
+    "ALLOWED_PRODUCTS": "HEALTH-ESSENTIAL,HEALTH-PLUS,HEALTH-PREMIER"
+  }
+}

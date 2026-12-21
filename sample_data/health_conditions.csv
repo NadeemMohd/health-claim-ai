@@ -1,0 +1,11 @@
+rule_id,condition_name,synonyms,icd10_prefix,marker,operator,threshold,threshold_max,unit,outcome,rule_text,effective_from
+HCR-001,Type 2 Diabetes Mellitus,type 2 diabetes;T2DM;diabetes mellitus type 2;non-insulin dependent diabetes,E11,HbA1c,<,44,,mmol/mol,NOT_COVERED,Diabetes where HbA1c is less than 44 mmol/mol is not covered.,2026-01-01
+HCR-002,Type 2 Diabetes Mellitus,type 2 diabetes;T2DM;diabetes mellitus type 2,E11,HbA1c,>=,75,,mmol/mol,REFER,Diabetes with HbA1c of 75 mmol/mol or above indicates poor control and must be referred to medical underwriting.,2026-01-01
+HCR-003,Essential Hypertension,hypertension;high blood pressure;HTN,I10,systolic_bp,>=,160,,mmHg,REFER,Hypertension with systolic blood pressure of 160 mmHg or above must be referred to medical underwriting.,2026-01-01
+HCR-004,Essential Hypertension,hypertension;high blood pressure;HTN,I10,diastolic_bp,>=,100,,mmHg,REFER,Hypertension with diastolic blood pressure of 100 mmHg or above must be referred to medical underwriting.,2026-01-01
+HCR-005,Obesity,obese;morbid obesity;severe obesity,E66,BMI,>=,40,,kg/m2,NOT_COVERED,Treatment where BMI is 40 kg/m2 or above and obesity is the primary reason for treatment is not covered.,2026-01-01
+HCR-006,Asthma,bronchial asthma;intermittent asthma,J45,,present,,,,COVERED,Acute exacerbations of asthma are covered until stabilised; routine asthma management follows the product handbook.,2026-01-01
+HCR-007,Chronic Kidney Disease,CKD;chronic renal failure,N18,eGFR,<,30,,mL/min/1.73m2,NOT_COVERED,Chronic kidney disease with eGFR below 30 (stage 4 or 5) is not covered.,2026-01-01
+HCR-008,Hypercholesterolaemia,high cholesterol;hyperlipidaemia,E78,total_cholesterol,>=,7.5,,mmol/L,REFER,Total cholesterol of 7.5 mmol/L or above must be referred to medical underwriting.,2026-01-01
+HCR-009,Meniscal Tear,torn meniscus;meniscus tear;medial meniscal tear;lateral meniscal tear,S83.2,,present,,,,COVERED,Acute meniscal tears caused by injury are covered as an acute musculoskeletal condition.,2026-01-01
+HCR-010,Pre-diabetes,impaired glucose tolerance;non-diabetic hyperglycaemia,R73,HbA1c,between,42,47,mmol/mol,REFER,HbA1c between 42 and 47 mmol/mol (pre-diabetes range) must be referred to medical underwriting.,2026-01-01

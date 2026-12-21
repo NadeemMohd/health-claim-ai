@@ -1,0 +1,20 @@
+{
+  "customer": {
+    "customer_id": "CUST-1002",
+    "first_name": "James",
+    "last_name": "Whitfield",
+    "date_of_birth": "1991-09-03",
+    "email": "james.whitfield@example.com",
+    "policy_number": "POL-HP-77310",
+    "product_code": "HEALTH-PLUS",
+    "policy_start_date": "2023-01-15"
+  },
+  "claim": {
+    "claim_reference": "CLM-2026-0002",
+    "claim_type": "DAY_PATIENT_SURGERY",
+    "treatment_requested": "Right knee arthroscopy for medial meniscal tear",
+    "estimated_cost_gbp": 4200.0,
+    "date_of_service": "2027-01-08"
+  },
+  "gp_letter_file": "sample_data/gp_letters/gp-letter-cust-1002.pdf"
+}

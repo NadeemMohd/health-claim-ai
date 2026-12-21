@@ -1,0 +1,20 @@
+{
+  "customer": {
+    "customer_id": "CUST-1001",
+    "first_name": "Aisha",
+    "last_name": "Khan",
+    "date_of_birth": "1979-04-12",
+    "email": "aisha.khan@example.com",
+    "policy_number": "POL-HE-55021",
+    "product_code": "HEALTH-ESSENTIAL",
+    "policy_start_date": "2024-03-01"
+  },
+  "claim": {
+    "claim_reference": "CLM-2026-0001",
+    "claim_type": "OUTPATIENT",
+    "treatment_requested": "Specialist endocrinology consultation and HbA1c monitoring",
+    "estimated_cost_gbp": 350.0,
+    "date_of_service": "2026-12-10"
+  },
+  "gp_letter_file": "sample_data/gp_letters/gp-letter-cust-1001.pdf"
+}
